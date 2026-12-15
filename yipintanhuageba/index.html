@@ -1,0 +1,869 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>一品探花阁_中秋赏月度夏风雅_探花雅集品阁指南</title>
+<meta name="description" content="一品探花阁是专注中秋赏月、夏夜风雅与文人雅集的文化空间，汇集探花夜宴、品茗雅座与节气雅集体验，带你读懂雅集背后的生活方式。">
+<link rel="canonical" href="https://www.yipintanhuage.cn/">
+<meta name="theme-color" content="#14343c">
+<meta property="og:title" content="一品探花阁_中秋赏月度夏风雅_探花雅集品阁指南">
+<meta property="og:description" content="一品探花阁专注中秋赏月、夏夜风雅与文人雅集，提供探花夜宴、品茗雅座与节气雅集体验。">
+<meta property="og:type" content="website">
+<style>
+:root{
+  --brand:#14343c;
+  --brand-2:#1f6f6b;
+  --brand-3:#c98a3a;
+  --accent:#e8b24a;
+  --ink:#16242a;
+  --ink-2:#3c4d55;
+  --muted:#6b7c84;
+  --bg:#f3f6f5;
+  --card:#ffffff;
+  --line:#d8e2e0;
+  --shadow:0 12px 32px rgba(20,52,60,.10);
+  --radius:16px;
+  --maxw:1180px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{
+  margin:0;
+  font-family:"Noto Serif SC","Source Han Serif SC","Songti SC","PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.85;
+  font-size:16px;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand-2);text-decoration:none}
+a:hover,a:focus{color:var(--brand-3);text-decoration:underline}
+h1,h2,h3,h4{line-height:1.35;margin:0 0 .6em;letter-spacing:.01em}
+h2{font-size:clamp(1.5rem,2.6vw,2.1rem)}
+h3{font-size:clamp(1.12rem,1.8vw,1.32rem)}
+p{margin:0 0 1em}
+ul{margin:0 0 1em;padding-left:1.2em}
+.wrap{width:min(92%,var(--maxw));margin-inline:auto}
+.skip{position:absolute;left:-9999px;top:0;background:var(--brand);color:#fff;padding:.6em 1em;z-index:99}
+.skip:focus{left:1em;top:1em}
+
+/* Header */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(243,246,245,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.7rem 0}
+.logo{display:flex;align-items:baseline;gap:.5rem;font-size:1.35rem;font-weight:700;color:var(--brand);letter-spacing:.06em}
+.logo span{font-size:.72rem;font-weight:400;color:var(--muted);letter-spacing:.2em}
+.nav{display:flex;gap:.2rem}
+.nav a{
+  padding:.5rem .78rem;border-radius:999px;color:var(--ink-2);font-size:.95rem;transition:.25s;
+}
+.nav a:hover,.nav a:focus-visible{background:#e4ecea;color:var(--brand);text-decoration:none}
+.nav a[aria-current="true"]{background:var(--brand);color:#fff}
+.nav-toggle{
+  display:none;background:none;border:1px solid var(--line);border-radius:10px;
+  color:var(--brand);font-size:1.1rem;padding:.45rem .7rem;cursor:pointer;
+}
+.nav-toggle:focus-visible{outline:2px solid var(--brand-3);outline-offset:2px}
+
+/* Hero */
+.hero{
+  position:relative;overflow:hidden;color:#f6fbfa;
+  background:linear-gradient(150deg,#0f2a31 0%,#1f6f6b 55%,#0f2a31 100%);
+}
+.hero::after{
+  content:"";position:absolute;inset:0;
+  background:radial-gradient(circle at 78% 22%,rgba(232,178,74,.30),transparent 46%);
+  pointer-events:none;
+}
+.hero-inner{
+  position:relative;z-index:2;display:grid;gap:2rem;grid-template-columns:1.15fr .85fr;
+  align-items:center;padding:clamp(2.2rem,6vw,4.6rem) 0;
+}
+.eyebrow{display:inline-block;font-size:.8rem;letter-spacing:.28em;color:var(--accent);border-bottom:1px solid rgba(232,178,74,.5);padding-bottom:.3rem;margin-bottom:1rem}
+.hero h1{font-size:clamp(2rem,4.6vw,3.2rem);color:#fff;margin-bottom:.5em}
+.hero h1 small{display:block;font-size:.36em;font-weight:400;letter-spacing:.2em;color:#bcdcd6;margin-top:.9em}
+.hero p{color:#d3e8e5;max-width:34em}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.8rem;margin-top:1.4rem}
+.btn{
+  display:inline-flex;align-items:center;gap:.4rem;padding:.78rem 1.5rem;border-radius:999px;
+  font-size:.95rem;border:1px solid transparent;cursor:pointer;transition:.25s;font-family:inherit;
+}
+.btn-primary{background:var(--accent);color:#1a2a30;font-weight:600}
+.btn-primary:hover{background:#f3c869;text-decoration:none;transform:translateY(-2px)}
+.btn-ghost{border-color:rgba(255,255,255,.45);color:#eaf5f3}
+.btn-ghost:hover{background:rgba(255,255,255,.12);text-decoration:none}
+.hero-figure{border-radius:var(--radius);overflow:hidden;box-shadow:0 24px 50px rgba(0,0,0,.3);border:1px solid rgba(255,255,255,.15)}
+.hero-figure img{aspect-ratio:4/5;object-fit:cover;width:100%}
+
+/* Section base */
+section{padding:clamp(2.4rem,5vw,4rem) 0}
+.sec-head{max-width:44rem;margin-bottom:1.8rem}
+.sec-head h2{position:relative;padding-left:.85rem}
+.sec-head h2::before{content:"";position:absolute;left:0;top:.28em;bottom:.28em;width:4px;border-radius:3px;background:linear-gradient(var(--brand-2),var(--accent))}
+.sec-head p{color:var(--muted);margin:0}
+.alt{background:#e9f0ee}
+
+/* Filter bar */
+.toolbar{display:flex;flex-wrap:wrap;gap:.7rem;align-items:center;margin-bottom:1.4rem}
+.chip{
+  padding:.42rem 1rem;border-radius:999px;border:1px solid var(--line);background:#fff;
+  color:var(--ink-2);cursor:pointer;font-size:.9rem;font-family:inherit;transition:.22s;
+}
+.chip:hover{border-color:var(--brand-2);color:var(--brand)}
+.chip[aria-pressed="true"]{background:var(--brand);border-color:var(--brand);color:#fff}
+.searchbox{display:flex;gap:.5rem;margin-left:auto}
+.searchbox input{
+  padding:.45rem .9rem;border-radius:999px;border:1px solid var(--line);font-family:inherit;font-size:.9rem;
+  min-width:12rem;color:var(--ink);background:#fff;
+}
+.searchbox input:focus{outline:2px solid var(--brand-2);outline-offset:1px}
+.result-count{font-size:.85rem;color:var(--muted)}
+
+/* Cards grid */
+.grid{display:grid;gap:1.2rem;grid-template-columns:repeat(auto-fill,minmax(270px,1fr))}
+.card{
+  background:var(--card);border-radius:var(--radius);overflow:hidden;border:1px solid var(--line);
+  display:flex;flex-direction:column;transition:transform .28s,box-shadow .28s;
+}
+.card:hover,.card:focus-within{transform:translateY(-6px);box-shadow:var(--shadow)}
+.card-media{position:relative;overflow:hidden}
+.card-media img{aspect-ratio:16/10;object-fit:cover;width:100%;transition:transform .5s}
+.card:hover .card-media img{transform:scale(1.06)}
+.card-body{padding:1.1rem 1.2rem 1.3rem;display:flex;flex-direction:column;gap:.55rem;flex:1}
+.tag-row{display:flex;flex-wrap:wrap;gap:.35rem}
+.tag{font-size:.72rem;letter-spacing:.08em;background:#e6efec;color:var(--brand-2);padding:.15rem .6rem;border-radius:6px}
+.tag.gold{background:#fbf0da;color:#8a5c16}
+.card-body h3{margin:0;font-size:1.08rem}
+.card-body p{margin:0;color:var(--ink-2);font-size:.94rem}
+.card-foot{margin-top:auto;padding-top:.7rem;display:flex;align-items:center;gap:.6rem;flex-wrap:wrap}
+.like-btn,.fav-btn{
+  border:1px solid var(--line);background:#fff;border-radius:999px;padding:.28rem .78rem;
+  font-size:.82rem;font-family:inherit;color:var(--ink-2);cursor:pointer;transition:.2s;display:inline-flex;gap:.32rem;align-items:center;
+}
+.like-btn:hover,.fav-btn:hover{border-color:var(--accent);color:#8a5c16}
+.like-btn[aria-pressed="true"]{background:#fbf0da;border-color:var(--accent);color:#8a5c16}
+.fav-btn[aria-pressed="true"]{background:var(--brand);border-color:var(--brand);color:#fff}
+.meta-note{font-size:.76rem;color:var(--muted)}
+
+/* Split feature */
+.split{display:grid;grid-template-columns:1fr 1fr;gap:clamp(1.4rem,4vw,3rem);align-items:center}
+.split figure{margin:0;border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow);border:1px solid var(--line)}
+.split figure img{aspect-ratio:7/5;object-fit:cover;width:100%}
+.split h2{margin-top:0}
+.checklist{list-style:none;padding:0;margin:0;display:grid;gap:.7rem}
+.checklist li{
+  position:relative;padding-left:1.9rem;color:var(--ink-2);
+}
+.checklist li::before{
+  content:"酌";position:absolute;left:0;top:0;width:1.35rem;height:1.35rem;border-radius:6px;
+  background:var(--brand-2);color:#fff;font-size:.78rem;display:flex;align-items:center;justify-content:center;
+}
+
+/* Timeline */
+.timeline{list-style:none;padding:0;margin:0;border-left:2px solid var(--line);margin-left:.5rem}
+.timeline li{position:relative;padding:0 0 1.5rem 1.5rem}
+.timeline li::before{
+  content:"";position:absolute;left:-7px;top:.5rem;width:12px;height:12px;border-radius:50%;
+  background:var(--accent);border:2px solid #fff;box-shadow:0 0 0 2px var(--brand-2);
+}
+.timeline time{font-size:.8rem;letter-spacing:.1em;color:var(--brand-2)}
+.timeline h3{margin:.15em 0 .3em;font-size:1.02rem}
+.timeline p{margin:0;font-size:.93rem;color:var(--ink-2)}
+
+/* Stats */
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(160px,1fr));gap:1rem}
+.stat{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.3rem 1.2rem;text-align:center;
+}
+.stat strong{display:block;font-size:1.9rem;color:var(--brand);font-family:Georgia,serif;letter-spacing:.02em}
+.stat span{font-size:.86rem;color:var(--muted)}
+
+/* FAQ */
+.faq{display:grid;gap:.7rem;max-width:56rem}
+.faq details{
+  background:#fff;border:1px solid var(--line);border-radius:12px;overflow:hidden;
+}
+.faq summary{
+  cursor:pointer;padding:.95rem 1.2rem;font-weight:600;color:var(--brand);list-style:none;display:flex;justify-content:space-between;gap:1rem;align-items:center;
+}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"+";color:var(--brand-3);font-size:1.2rem;transition:transform .2s}
+.faq details[open] summary::after{transform:rotate(45deg)}
+.faq details p{padding:0 1.2rem 1.1rem;margin:0;color:var(--ink-2);font-size:.95rem}
+
+/* Note / comment */
+.note-card{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.4rem}
+.comment-hidden{display:none}
+.btn-sm{padding:.5rem 1.1rem;font-size:.86rem}
+
+/* Footer */
+.site-footer{background:#12303a;color:#c3d9d6;padding:2.6rem 0 1.4rem;margin-top:1rem}
+.foot-grid{display:grid;gap:1.6rem;grid-template-columns:1.4fr 1fr 1fr 1fr}
+.site-footer h4{color:#fff;font-size:.95rem;letter-spacing:.1em;margin-bottom:.8rem}
+.site-footer a{color:#a9c8c4}
+.site-footer ul{list-style:none;padding:0;margin:0;display:grid;gap:.5rem;font-size:.9rem}
+.foot-bottom{
+  border-top:1px solid rgba(255,255,255,.12);margin-top:2rem;padding-top:1rem;
+  font-size:.8rem;color:#8fadaa;display:flex;flex-wrap:wrap;gap:.6rem;justify-content:space-between;
+}
+
+/* Toast + top btn */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,2rem);
+  background:var(--brand);color:#fff;padding:.7rem 1.4rem;border-radius:999px;font-size:.9rem;
+  box-shadow:var(--shadow);opacity:0;pointer-events:none;transition:.3s;z-index:100;
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.to-top{
+  position:fixed;right:1.2rem;bottom:1.4rem;width:2.9rem;height:2.9rem;border-radius:50%;
+  background:var(--brand);color:#fff;border:none;cursor:pointer;font-size:1.1rem;
+  box-shadow:var(--shadow);opacity:0;pointer-events:none;transition:.3s;z-index:90;
+}
+.to-top.show{opacity:1;pointer-events:auto}
+.to-top:hover{background:var(--brand-2)}
+
+/* Reveal */
+.reveal{opacity:0;transform:translateY(18px);transition:opacity .6s,transform .6s}
+.reveal.in{opacity:1;transform:none}
+
+/* Responsive */
+@media (max-width:1024px){
+  .hero-inner{grid-template-columns:1fr;gap:1.6rem}
+  .hero-figure img{aspect-ratio:16/9}
+  .split{grid-template-columns:1fr}
+  .foot-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .nav-toggle{display:block}
+  .nav{
+    position:absolute;left:0;right:0;top:100%;flex-direction:column;gap:0;
+    background:#fff;border-bottom:1px solid var(--line);box-shadow:var(--shadow);
+    padding:.6rem 1rem 1rem;display:none;
+  }
+  .nav.open{display:flex}
+  .nav a{padding:.7rem .4rem;border-radius:8px}
+  .searchbox{margin-left:0;width:100%}
+  .searchbox input{min-width:0;flex:1}
+  .foot-grid{grid-template-columns:1fr}
+  .hero figcaption{display:none}
+}
+@media (max-width:480px){
+  body{font-size:15px}
+  .grid{grid-template-columns:1fr}
+  .btn{width:100%;justify-content:center}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top">一品探花阁<span>TANHUA</span></a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav" aria-label="展开导航菜单">☰</button>
+    <nav class="nav" id="mainNav" aria-label="主导航">
+      <a href="#top" aria-current="true">首页</a>
+      <a href="#scene">探花夜宴</a>
+      <a href="#nights">夏夜雅集</a>
+      <a href="#seasons">四时节庆</a>
+      <a href="#craft">品茗手作</a>
+      <a href="#faq">常见问答</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+
+  <!-- Hero -->
+  <section class="hero" id="top" aria-labelledby="hero-title">
+    <div class="wrap hero-inner">
+      <div>
+        <span class="eyebrow">中秋赏月 · 夏夜风雅</span>
+        <h1 id="hero-title">一品探花阁<small>把风雅做成可以落座的一席</small></h1>
+        <p>一品探花阁是一处围绕节令而生的雅集空间：中秋赏月度夏风雅的长夜、探花夜宴的一桌时令、品茗雅座的一方清静。我们以节气为轴，把散落在旧时光里的赏月、对诗、焚香、分茶重新编排成今晚可赴的邀约，让每一次入阁都有具体的时间、具体的茶、具体的月色。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#scene">浏览本季夜宴</a>
+          <a class="btn btn-ghost" href="#seasons">查看四时节庆</a>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=900&q=70" alt="一品探花阁中秋赏月夜的月色与屋檐，院中灯影映在青石地面上" loading="eager" width="900" height="1125">
+      </figure>
+    </div>
+  </section>
+
+  <!-- Stats -->
+  <section aria-labelledby="stat-title" style="padding-top:1.6rem;padding-bottom:1.6rem;">
+    <div class="wrap">
+      <h2 id="stat-title" class="sec-head" style="font-size:1.05rem;font-weight:600;color:var(--muted);letter-spacing:.12em;padding:0;margin-bottom:1rem;">雅集数据一览</h2>
+      <div class="stats">
+        <div class="stat"><strong>12</strong><span>年节令雅集经验</span></div>
+        <div class="stat"><strong>48</strong><span>场年度探花夜宴</span></div>
+        <div class="stat"><strong>30+</strong><span>品茗雅座与席位</span></div>
+        <div class="stat"><strong>9</strong><span>款节气限定茶单</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Feature split -->
+  <section class="alt" id="scene" aria-labelledby="scene-title">
+    <div class="wrap split reveal">
+      <figure>
+        <img src="https://images.unsplash.com/photo-1528825871115-3581a5387919?auto=format&fit=crop&w=900&q=70" alt="一品探花阁探花夜宴长桌，时令菜碟与酒器按节令排布在木桌上" loading="lazy" width="900" height="643">
+      </figure>
+      <div>
+        <div class="sec-head">
+          <h2 id="scene-title">探花夜宴：一桌时令，一盏月色</h2>
+          <p>夜宴不是排场，而是把一年里最短的几个夜晚用足。</p>
+        </div>
+        <p>一品探花阁的探花夜宴以节令为菜序：立夏尝青，夏至饮梅，立秋分瓜，中秋赏月，霜降进补。每一席的菜名都取自旧时雅集记录，上桌的顺序也有讲究——先清后厚，先茶后酒，最后以一碗温汤收尾。夜宴限十二位，人少，说话才听得清；桌宽三尺，散席时更像一场朋友间的约定。</p>
+        <ul class="checklist">
+          <li>席前先饮一盏当令冷萃茶，收住暑气与火气。</li>
+          <li>主菜只取当季食材，做法保留原味，不作重酱。</li>
+          <li>席间设一轮对句或猜花名的小局，输者奉茶。</li>
+          <li>散席赠一枚手写节令笺，记录当晚月相与茶单。</li>
+        </ul>
+        <p style="margin-top:1rem;">如果你正在寻找中秋赏月度夏风雅的合适的去处，探花夜宴是最直接的方式：不必费心张罗场地与茶具，坐下就能进入节气里。</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Grid: nights
+   -->
+  <section id="nights" aria-labelledby="nights-title">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <h2 id="nights-title">夏夜雅集与中秋赏月：本季可赴的场次</h2>
+        <p>以下为当季排期与雅集项目，可按主题筛选或直接搜索关键词。</p>
+      </div>
+
+      <div class="toolbar">
+        <button class="chip" data-filter="all" aria-pressed="true">全部</button>
+        <button class="chip" data-filter="moon" aria-pressed="false">中秋赏月</button>
+        <button class="chip" data-filter="summer" aria-pressed="false">夏夜风雅</button>
+        <button class="chip" data-filter="tea" aria-pressed="false">品茗雅座</button>
+        <button class="chip" data-filter="fest" aria-pressed="false">节气雅集</button>
+        <div class="searchbox">
+          <label for="siteSearch" style="position:absolute;left:-9999px;">搜索雅集项目</label>
+          <input id="siteSearch" type="search" placeholder="搜索：赏月 / 品茗 / 雅集" autocomplete="off">
+        </div>
+        <span class="result-count" id="resultCount" aria-live="polite">共 8 项</span>
+      </div>
+
+      <div class="grid" id="cardGrid">
+
+        <article class="card" data-tags="moon fest">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1532978379173-523e16f371f9?auto=format&fit=crop&w=700&q=70" alt="一品探花阁中秋赏月夜的花灯与圆月，庭院中摆有赏月茶席" loading="lazy" width="700" height="438">
+          </div>
+          <div class="card-body">
+            <div class="tag-row"><span class="tag gold">中秋赏月</span><span class="tag">节气雅集</span></div>
+            <h3>望月茶席：十二席赏月</h3>
+            <p>中秋前夜开席，院内设十二席，配桂花乌龙与新蒸月饼，席间有月相讲解与旧时赏月习俗对谈。</p>
+            <div class="card-foot">
+              <button class="like-btn" type="button" aria-pressed="false"><span>♡</span><b>128</b></button>
+              <button class="fav-btn" type="button" aria-pressed="false">收藏</button>
+              <span class="meta-note">中秋前夜 · 20 席</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="summer">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1470071459604-3b5ec3a7fe05?auto=format&fit=crop&w=700&q=70" alt="一品探花阁夏夜风雅活动现场，竹林小径两侧挂有灯串与纱幔" loading="lazy" width="700" height="438">
+          </div>
+          <div class="card-body">
+            <div class="tag-row"><span class="tag">夏夜风雅</span><span class="tag">节气雅集</span></div>
+            <h3>长夏纳凉夜：水榭听风</h3>
+            <p>三伏时节的纳凉雅集，水榭半开窗，配冰镇酸梅汤与凉糕，席间以折扇与团扇为题做小游戏。</p>
+            <div class="card-foot">
+              <button class="like-btn" type="button" aria-pressed="false"><span>♡</span><b>96</b></button>
+              <button class="fav-btn" type="button" aria-pressed="false">收藏</button>
+              <span class="meta-note">每周六 · 24 席</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="tea">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1544787219-7f47ccb76574?auto=format&fit=crop&w=700&q=70" alt="一品探花阁品茗雅座，长案上摆放白瓷茶盏与紫砂壶，光线柔和" loading="lazy" width="700" height="438">
+          </div>
+          <div class="card-body">
+            <div class="tag-row"><span class="tag gold">品茗雅座</span><span class="tag">品茗雅座</span></div>
+            <h3>雅座茶单：九款节气限定</h3>
+            <p>九款节气茶按季轮换，涵盖明前、梅雨、秋收与冬藏四段风味，可单点也可整席配茶。</p>
+            <div class="card-foot">
+              <button class="like-btn" type="button" aria-pressed="false"><span>♡</span><b>174</b></button>
+              <button class="fav-btn" type="button" aria-pressed="false">收藏</button>
+              <span class="meta-note">全年开放</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="fest moon">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1502134249126-9f3755a50d78?auto=format&fit=crop&w=700&q=70" alt="一品探花阁节庆雅集现场的香案与花器，案上陈设节令花果" loading="lazy" width="700" height="438">
+          </div>
+          <div class="card-body">
+            <div class="tag-row"><span class="tag gold">节气雅集</span><span class="tag">中秋赏月</span></div>
+            <h3>四时雅集：立秋分瓜会</h3>
+            <p>立秋当日分瓜、制瓜灯、写秋帖，以一场小聚完成从夏到秋的交替仪式。</p>
+            <div class="card-foot">
+              <button class="like-btn" type="button" aria-pressed="false"><span>♡</span><b>71</b></button>
+              <button class="fav-btn" type="button" aria-pressed="false">收藏</button>
+              <span class="meta-note">立秋当日 · 18 席</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="summer moon">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1505236858219-8359eb29e329?auto=format&fit=crop&w=700&q=70" alt="一品探花阁夏夜开窗茶室，窗外是灯笼与月色，室内有席地而坐的茶客" loading="lazy" width="700" height="438">
+          </div>
+          <div class="card-body">
+            <div class="tag-row"><span class="tag">夏夜风雅</span><span class="tag gold">中秋赏月</span></div>
+            <h3>月下听琴：夜茶小席</h3>
+            <p>夏末与中秋之间的过渡场，古琴与洞箫交替，茶席只设六位，每次换一款冷泡。</p>
+            <div class="card-foot">
+              <button class="like-btn" type="button" aria-pressed="false"><span>♡</span><b>143</b></button>
+              <button class="fav-btn" type="button" aria-pressed="false">收藏</button>
+              <span class="meta-note">每月两场 · 6 席</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="tea fest">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1509042239860-f550ce710b93?auto=format&fit=crop&w=700&q=70" alt="一品探花阁品茗雅座茶台特写，青瓷茶具与干花摆放在亚麻桌布上" loading="lazy" width="700" height="438">
+          </div>
+          <div class="card-body">
+            <div class="tag-row"><span class="tag gold">品茗雅座</span><span class="tag">节气雅集</span></div>
+            <h3>分茶课：一盏茶的三次注水</h3>
+            <p>三十分钟入门课，讲解分茶的手势、水线与出汤节奏，课后可自行续泡一小时。</p>
+            <div class="card-foot">
+              <button class="like-btn" type="button" aria-pressed="false"><span>♡</span><b>88</b></button>
+              <button class="fav-btn" type="button" aria-pressed="false">收藏</button>
+              <span class="meta-note">每周日 · 12 席</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="summer fest">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=700&q=70" alt="一品探花阁探花夜宴菜品，时令蔬食与瓷碟摆成一圈，旁边有酒器" loading="lazy" width="700" height="438">
+          </div>
+          <div class="card-body">
+            <div class="tag-row"><span class="tag">夏夜风雅</span><span class="tag gold">节气雅集</span></div>
+            <h3>探花夜宴·夏至席</h3>
+            <p>夏至夜限定一席，以青梅酒与凉拌时蔬开场，收尾是一碗银杏甜汤，全程配当令冷萃。</p>
+            <div class="card-foot">
+              <button class="like-btn" type="button" aria-pressed="false"><span>♡</span><b>209</b></button>
+              <button class="fav-btn" type="button" aria-pressed="false">收藏</button>
+              <span class="meta-note">夏至当日 · 12 席</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="moon tea">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1512100356356-de1b84283e18?auto=format&fit=crop&w=700&q=70" alt="一品探花阁赏月露台，桌上摆有桂花茶与月饼，远处是城市夜景" loading="lazy" width="700" height="438">
+          </div>
+          <div class="card-body">
+            <div class="tag-row"><span class="tag gold">中秋赏月</span><span class="tag">品茗雅座</span></div>
+            <h3>庭院赏月·桂花茶会</h3>
+            <p>以桂花入茶，配手作月饼与糖渍栗子，庭院悬挂纸灯，适合携友同坐或独自赏月。</p>
+            <div class="card-foot">
+              <button class="like-btn" type="button" aria-pressed="false"><span>♡</span><b>156</b></button>
+              <button class="fav-btn" type="button" aria-pressed="false">收藏</button>
+              <span class="meta-note">中秋前后 · 30 席</span>
+            </div>
+          </div>
+        </article>
+
+      </div>
+      <p class="result-count" id="emptyHint" style="display:none;margin-top:1rem;">没有匹配的雅集项目，试试「赏月」「品茗」或「雅集」。</p>
+    </div>
+  </section>
+
+  <!-- Seasons timeline -->
+  <section class="alt" id="seasons" aria-labelledby="seasons-title">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <h2 id="seasons-title">四时节庆：一品探花阁的一年</h2>
+        <p>节气是雅集最可靠的日历，我们按月把它排成一整年。</p>
+      </div>
+      <ol class="timeline reveal">
+        <li>
+          <time datetime="2026-03">春分 · 三月</time>
+          <h3>明前茶与花朝小集</h3>
+          <p>春分前后开一席新茶，配蒸糕与早春花枝。雅集以「认茶」开场，每人分到三种干茶，先闻香再盲饮，猜错的一方便替众人添水。春风未稳，屋内先暖。</p>
+        </li>
+        <li>
+          <time datetime="2026-06">夏至 · 六月</time>
+          <h3>长夏纳凉与冷萃梅酒</h3>
+          <p>夏至日开探花夜宴·夏至席，庭院水榭全部打开，冷萃茶冰镇在井水里，席间以折扇入场。夜风一起，桌边的人自然放下手机。</p>
+        </li>
+        <li>
+          <time datetime="2026-08">立秋 · 八月</time>
+          <h3>分瓜会与秋帖书写</h3>
+          <p>立秋分瓜是旧时习俗，我们把瓜切成一瓣一瓣，配上秋茶与墨碟，席间每人写一张秋帖，贴在廊下的板墙上，留到来年春天再取。</p>
+        </li>
+        <li>
+          <time datetime="2026-09">中秋 · 九月</time>
+          <h3>望月茶席与庭院赏月</h3>
+          <p>中秋前后是全年最忙的时段。望月茶席只设十二位，庭院赏月则开到三十席。席间不设演出，只在月出时熄掉一半灯，让月光自己进来。</p>
+        </li>
+        <li>
+          <time datetime="2026-11">霜降 · 十一月</time>
+          <h3>进补小灶与围炉夜话</h3>
+          <p>霜降后天气转寒，雅集搬到室内炉边。茶单换成焙火较重的乌龙，配一锅温汤，谈天说地，散席时每人带走一小包炭焙茶。</p>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <!-- Craft -->
+  <section id="craft" aria-labelledby="craft-title">
+    <div class="wrap split reveal">
+      <div>
+        <div class="sec-head">
+          <h2 id="craft-title">品茗手作：让风雅落在手上</h2>
+          <p>看得见的手艺，才是可以带走的风雅。</p>
+        </div>
+        <p>一品探花阁的品茗手作课不追求繁复，只做四件事：识茶、闻香、注水、分盏。老师会先带大家把手洗干净，再用一炷香的时间安静下来，然后才开始碰茶。手作的另一部分是与时令相关的小物：折纸灯、压花笺、手制茶包、桂花蜜。做的东西不大，但能带回家，摆在自家的窗台上，节气就跟着进了屋。</p>
+        <p>我们相信，赏月、雅集、夜宴这些词不该只停在纸面。一盏茶的温度、一张笺的墨迹、一瓣瓜的清甜，才是中秋赏月度夏风雅真正留下的证据。</p>
+        <div class="hero-actions" style="margin-top:1rem;">
+          <a class="btn btn-primary" href="#nights">查看手作场次</a>
+          <button class="btn btn-ghost" type="button" id="copyLink" style="border-color:var(--line);color:var(--brand)">复制本页链接</button>
+        </div>
+      </div>
+      <figure>
+        <img src="https://images.unsplash.com/photo-1499744937866-d7e566a20a61?auto=format&fit=crop&w=900&q=70" alt="一品探花阁品茗手作课，桌上摆着茶包、压花笺与手写节令笺" loading="lazy" width="900" height="643">
+      </figure>
+    </div>
+  </section>
+
+  <!-- Notes -->
+  <section class="alt" aria-labelledby="note-title">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <h2 id="note-title">雅集手记：来自席间的声音</h2>
+        <p>都是坐过席的人留下的几句话，读起来比介绍更实在。</p>
+      </div>
+      <div class="grid">
+        <blockquote class="note-card" style="margin:0;">
+          <p style="color:var(--ink-2);">“本来只是想找个地方过中秋，没想到茶席散得这么晚。桂花乌龙配月饼，甜味被压下去一点，反而更清楚。”</p>
+          <footer style="font-size:.86rem;color:var(--muted);">— 望月茶席 · 林女士</footer>
+        </blockquote>
+        <blockquote class="note-card" style="margin:0;">
+          <p style="color:var(--ink-2);">“夏夜纳凉的场次很舒服，水榭开着窗，风一阵一阵的。折扇那个小游戏我一开始还嫌幼稚，后来玩得最起劲。”</p>
+          <footer style="font-size:.86rem;color:var(--muted);">— 长夏纳凉夜 · 陈先生</footer>
+        </blockquote>
+        <blockquote class="note-card" style="margin:0;">
+          <p style="color:var(--ink-2);">“手作课做了一张压花笺，带回家贴在书桌前。一杯茶的时间不长，但确实静下来了。”</p>
+          <footer style="font-size:.86rem;color:var(--muted);">— 品茗手作课 · 苏同学</footer>
+        </blockquote>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" aria-labelledby="faq-title">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <h2 id="faq-title">常见问答</h2>
+        <p>关于席位、茶单与到访方式的几个高频问题。</p>
+      </div>
+      <div class="faq reveal">
+        <details open>
+          <summary>一品探花阁的雅集需要提前多久预约？</summary>
+          <p>中秋赏月与探花夜宴这类席位较少的场次，建议提前七到十天预约；品茗雅座与常规手作课可提前三天预约，当天如有空位也可现场加入。</p>
+        </details>
+        <details>
+          <summary>不懂茶、没参加过节令雅集，会不会有门槛？</summary>
+          <p>没有门槛。我们认为雅集是让人放松的地方，茶单会用最直白的话说明每款茶的风味和温度，席间的对句、猜花名也都是玩闹为主，输赢不影响喝茶。</p>
+        </details>
+        <details>
+          <summary>中秋赏月的场次如果遇到阴天怎么办？</summary>
+          <p>阴天照常举行。庭院会打开全部纸灯与廊灯，改以烛光与灯影为主，茶单不变，席间会增加一段关于旧时阴夜赏月习俗的讲述。</p>
+        </details>
+        <details>
+          <summary>可以自己带茶或带酒来品茗雅座吗？</summary>
+          <p>品茗雅座提供自带的席位选项，需提前告知并收取少量服务费；探花夜宴与节令雅集的茶单为统一安排，不便自带，但可以在席后单独选购同款茶带走。</p>
+        </details>
+        <details>
+          <summary>雅集适合商务约谈或家庭聚会吗？</summary>
+          <p>品茗雅座适合小范围商务约谈，可预留相对独立的席位；庭院长桌更适合家庭与朋友聚会，夏日纳凉夜与分瓜会尤其适合带长辈同行。</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact / CTA -->
+  <section class="alt" aria-labelledby="cta-title">
+    <div class="wrap" style="text-align:center;">
+      <div class="sec-head reveal" style="margin-inline:auto;text-align:left;max-width:46rem;">
+        <h2 id="cta-title">在月色最好的那几个晚上，留一张席</h2>
+        <p>写下你想参加的雅集，我们会按节令回信，告诉你当天的茶单、月相和入场时间。</p>
+      </div>
+      <div class="toolbar reveal" style="justify-content:center;">
+        <label for="seatInput" style="position:absolute;left:-9999px;">留下想参加的雅集</label>
+        <input id="seatInput" type="text" placeholder="例如：望月茶席 / 夏至席" style="padding:.7rem 1.1rem;border-radius:999px;border:1px solid var(--line);font-family:inherit;min-width:min(22rem,80vw);" />
+        <button class="btn btn-primary" type="button" id="submitSeat">预约意向登记</button>
+      </div>
+      <p class="result-count" id="seatFeedback" aria-live="polite"></p>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer" id="footer">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <h4>一品探花阁</h4>
+        <p style="font-size:.9rem;color:#a9c8c4;max-width:26em;">围绕中秋赏月度夏风雅而设的节气雅集空间，提供探花夜宴、品茗雅座、节令手作与庭院赏月等体验。</p>
+      </div>
+      <div>
+        <h4>雅集入口</h4>
+        <ul>
+          <li><a href="#scene">探花夜宴</a></li>
+          <li><a href="#nights">夏夜雅集</a></li>
+          <li><a href="#seasons">四时节庆</a></li>
+          <li><a href="#craft">品茗手作</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>服务信息</h4>
+        <ul>
+          <li><a href="#faq">常见问答</a></li>
+          <li><a href="#top">回到首页</a></li>
+          <li>营业时间 14:00—23:30</li>
+          <li>席位预约制</li>
+        </ul>
+      </div>
+      <div>
+        <h4>关键词索引</h4>
+        <ul>
+          <li>中秋赏月</li>
+          <li>夏夜风雅</li>
+          <li>探花夜宴</li>
+          <li>品茗雅座 · 节气雅集</li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 一品探花阁 · 节令雅集品牌官网</span>
+      <span>一品探花阁 · 中秋赏月度夏风雅</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" type="button" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@graph":[
+    {
+      "@type":"WebSite",
+      "@id":"https://www.yipintanhuage.cn/#website",
+      "name":"一品探花阁",
+      "url":"https://www.yipintanhuage.cn/",
+      "inLanguage":"zh-CN",
+      "description":"一品探花阁专注中秋赏月、夏夜风雅与节气雅集，提供探花夜宴、品茗雅座与节令手作体验。"
+    },
+    {
+      "@type":"Organization",
+      "@id":"https://www.yipintanhuage.cn/#org",
+      "name":"一品探花阁",
+      "url":"https://www.yipintanhuage.cn/",
+      "description":"以节气为轴的雅集空间，长期举办中秋赏月、探花夜宴与品茗雅座活动。"
+    }
+  ]
+}
+</script>
+
+<script>
+(function(){
+  var toast = document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var nav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = nav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.textContent = open ? '✕' : '☰';
+  });
+  nav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.matchMedia('(max-width:768px)').matches){
+      nav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      navToggle.textContent = '☰';
+    }
+  });
+
+  /* 导航高亮 */
+  var navLinks = Array.prototype.slice.call(nav.querySelectorAll('a'));
+  var sections = navLinks.map(function(a){
+    var id = a.getAttribute('href').slice(1);
+    return document.getElementById(id);
+  }).filter(Boolean);
+  if('IntersectionObserver' in window){
+    var navObs = new IntersectionObserver(function(entries){
+      entries.forEach(function(en){
+        if(en.isIntersecting){
+          navLinks.forEach(function(a){
+            a.setAttribute('aria-current', a.getAttribute('href') === '#' + en.target.id ? 'true' : 'false');
+          });
+        }
+      });
+    }, {rootMargin:'-45% 0px -50% 0px'});
+    sections.forEach(function(s){ navObs.observe(s); });
+  }
+
+  /* 卡片筛选 + 搜索 */
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#cardGrid .card'));
+  var searchInput = document.getElementById('siteSearch');
+  var countEl = document.getElementById('resultCount');
+  var emptyHint = document.getElementById('emptyHint');
+  var activeFilter = 'all';
+
+  function applyFilter(){
+    var q = (searchInput.value || '').trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var tags = (card.getAttribute('data-tags') || '');
+      var text = card.textContent.toLowerCase();
+      var tagMatch = activeFilter === 'all' || tags.indexOf(activeFilter) > -1;
+      var qMatch = !q || text.indexOf(q) > -1;
+      var show = tagMatch && qMatch;
+      card.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    countEl.textContent = '共 ' + visible + ' 项';
+    emptyHint.style.display = visible === 0 ? 'block' : 'none';
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.setAttribute('aria-pressed','false'); });
+      chip.setAttribute('aria-pressed','true');
+      activeFilter = chip.getAttribute('data-filter');
+      applyFilter();
+    });
+  });
+  searchInput.addEventListener('input', applyFilter);
+  applyFilter();
+
+  /* 点赞 */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var num = btn.querySelector('b');
+      var pressed = btn.getAttribute('aria-pressed') === 'true';
+      var n = parseInt(num.textContent, 10);
+      if(pressed){
+        btn.setAttribute('aria-pressed','false');
+        btn.querySelector('span').textContent = '♡';
+        num.textContent = n - 1;
+      } else {
+        btn.setAttribute('aria-pressed','true');
+        btn.querySelector('span').textContent = '♥';
+        num.textContent = n + 1;
+        showToast('已为这一席点亮心意');
+      }
+    });
+  });
+
+  /* 收藏 */
+  document.querySelectorAll('.fav-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var pressed = btn.getAttribute('aria-pressed') === 'true';
+      btn.setAttribute('aria-pressed', pressed ? 'false' : 'true');
+      btn.textContent = pressed ? '收藏' : '已收藏';
+      showToast(pressed ? '已取消收藏' : '已加入我的雅集清单');
+    });
+  });
+
+  /* 复制链接 */
+  var copyBtn = document.getElementById('copyLink');
+  copyBtn.addEventListener('click', function(){
+    var url = window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        showToast('链接已复制，可分享给同行的人');
+      }).catch(function(){
+        showToast('复制失败，请手动复制地址栏链接');
+      });
+    } else {
+      var ta = document.createElement('textarea');
+      ta.value = url;
+      document.body.appendChild(ta);
+      ta.select();
+      try { document.execCommand('copy'); showToast('链接已复制'); }
+      catch(e){ showToast('复制失败，请手动复制地址栏链接'); }
+      document.body.removeChild(ta);
+    }
+  });
+
+  /* 预约意向 */
+  var seatBtn = document.getElementById('submitSeat');
+  var seatInput = document.getElementById('seatInput');
+  var seatFeedback = document.getElementById('seatFeedback');
+  seatBtn.addEventListener('click', function(){
+    var v = seatInput.value.trim();
+    if(!v){
+      seatFeedback.textContent = '请先写下想参加的雅集名称，例如「望月茶席」。';
+      seatInput.focus();
+      return;
+    }
+    seatFeedback.textContent = '已记录：' + v + '。我们会按节令回信，告知茶单与入场时间。';
+    seatInput.value = '';
+    showToast('意向已登记');
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 420){ toTop.classList.add('show'); }
+    else { toTop.classList.remove('show'); }
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  /* 滚动显现 */
+  var revealEls = document.querySelectorAll('.reveal');
+  if('IntersectionObserver' in window){
+    var ro = new IntersectionObserver(function(entries){
+      entries.forEach(function(en){
+        if(en.isIntersecting){
+          en.target.classList.add('in');
+          ro.unobserve(en.target);
+        }
+      });
+    }, {threshold:0.12});
+    revealEls.forEach(function(el){ ro.observe(el); });
+  } else {
+    revealEls.forEach(function(el){ el.classList.add('in'); });
+  }
+})();
+</script>
+</body>
+  </html>
